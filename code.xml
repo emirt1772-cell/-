@@ -13,7 +13,7 @@
 -испытания
 -only up</description>
     <deviceName>SM-A145F</deviceName>
-    <gitRemoteUrl></gitRemoteUrl>
+    <gitRemoteUrl>https://github.com/emirt1772-cell/-.git</gitRemoteUrl>
     <isCastProject>false</isCastProject>
     <landscapeMode>true</landscapeMode>
     <listeningLanguageTag></listeningLanguageTag>
